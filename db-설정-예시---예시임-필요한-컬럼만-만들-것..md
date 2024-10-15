@@ -42,7 +42,7 @@
 | **Payment (결제)**  | id                | INTEGER              | 결제 고유 ID (기본 키, 자동 증가)       | false     |
 |          | bookingId         | INTEGER              | 예약 ID (외래 키, Booking 모델 참조)    | false     |
 |          | amount            | DECIMAL(10, 2)       | 결제 금액                                 | false     |
-|          | status            | ENUM('completed', 'pending', 'failed') | 결제 상태   | false     |
+|          | status            | ENUM('completed', 'pending', 'failed','refunded') | 결제 상태   | false     |
 |          | createdAt         | DATE                 | 결제 생성일 (자동으로 관리됨)            | false     |
 |          | updatedAt         | DATE                 | 결제 수정일 (자동으로 관리됨)            | false     |
 |----------|-------------------|----------------------|-------------------------------------------|-----------|
